@@ -43,8 +43,8 @@ If there is no solution to the problem,  print  "Solution does not exist"
 ## Program:
 ```java
 /*
-Developed by: SHEHAN SHAJAHAN
-Register Number:  212223240154
+Developed by: SHYAM S
+Register Number:  212223240156
 */
 import java.util.Scanner;
 
